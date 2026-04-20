@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/rectangle"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Sokogarden App"
+        android:textAlignment="center"
+        android:textSize="40sp"
+        android:textColor="#0DB80D"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        android:fontFamily="cursive" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign Up"
+        android:textSize="20sp"
+        android:layout_margin="20dp"
+        android:backgroundTint="#0DA00D"
+        android:textColor="@color/white"
+        android:id="@+id/signup"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign In"
+        android:textSize="20sp"
+        android:layout_margin="20dp"
+        android:backgroundTint="#0DA00D"
+        android:textColor="@color/white"
+        android:id="@+id/signin"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/about"
+        android:text="About Info"
+        android:layout_margin="20dp"
+        android:textSize="20sp"
+        android:backgroundTint="#0A940D"
+        android:textColor="@color/white"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/speechtext"
+        android:text="Speech to Text"
+        android:textSize="20sp"
+        android:layout_margin="20dp"
+        android:backgroundTint="#0A940D"
+        android:textColor="@color/white" />
+
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressbar"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/recyclerview"
+        tools:listitem="@layout/single_item" />
+
+
+</LinearLayout>
